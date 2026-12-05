@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ida Nefes</title>
+<meta name="description" content="Kaz Dağları'ndaki arazimizde, kendi kolonilerimizden.">
+<link rel="canonical" href="https://www.idanefes.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ida Nefes">
+<meta property="og:title" content="Ida Nefes">
+<meta property="og:description" content="Kaz Dağları'ndaki arazimizde, kendi kolonilerimizden.">
+<meta property="og:url" content="https://www.idanefes.com/">
+<meta property="og:image" content="https://www.idanefes.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IDA NEFES, ormanlı bir zirve ve bulutlar">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.idanefes.com/og.jpg">
+<link rel="icon" type="image/svg+xml" href="ida-nefes-emblem-gold.svg">
+<style>
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-display: swap; font-weight: 400; src:url(fonts/cormorant-garamond-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-display: swap; font-weight: 400; src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-display: swap; font-weight: 500; src:url(fonts/cormorant-garamond-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-display: swap; font-weight: 500; src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-display: swap; font-weight: 600; src:url(fonts/cormorant-garamond-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-display: swap; font-weight: 600; src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-display: swap; font-weight: 400; src:url(fonts/cormorant-garamond-latin-ext-400-italic.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-display: swap; font-weight: 400; src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Jost'; font-style: normal; font-display: swap; font-weight: 300; src:url(fonts/jost-latin-ext-300-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Jost'; font-style: normal; font-display: swap; font-weight: 300; src:url(fonts/jost-latin-300-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Jost'; font-style: normal; font-display: swap; font-weight: 400; src:url(fonts/jost-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Jost'; font-style: normal; font-display: swap; font-weight: 400; src:url(fonts/jost-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Jost'; font-style: normal; font-display: swap; font-weight: 500; src:url(fonts/jost-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Jost'; font-style: normal; font-display: swap; font-weight: 500; src:url(fonts/jost-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+:root{--forest:#18382E;--forest-deep:#0e231c;--lime:#F3EBDD;--gold:#B08B4F;--gold-soft:#d2b07a;--saffron:#AC4A27}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--forest-deep)}
+body{font-family:Jost,system-ui,sans-serif;font-weight:300;color:var(--lime);background:var(--forest-deep);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+
+/* header: one quiet shop path, off the image */
+header{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px clamp(18px,4vw,48px);font-size:12px;letter-spacing:.22em;text-transform:uppercase;mix-blend-mode:difference;color:#fff}
+header nav{display:flex;gap:clamp(14px,2.4vw,32px);align-items:center}
+header button{all:unset;cursor:pointer;letter-spacing:.22em}
+header button b{font-weight:500}
+
+/* hero: sticky canvas scrubbed by scroll */
+.hero{position:relative;height:545vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.veil{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(14,35,28,.0) 55%,rgba(14,35,28,.55) 100%)}
+.layer{position:absolute;inset:0;display:flex;flex-direction:column;pointer-events:none;opacity:0;will-change:opacity,transform}
+.layer.on{pointer-events:auto}
+
+.intro{align-items:center;justify-content:flex-start;padding-top:22vh;text-align:center;color:var(--forest)}
+.intro img{width:min(62vw,620px);height:auto}
+.intro p{margin-top:22px;font-size:clamp(20px,2.2vw,30px);font-style:italic;color:var(--lime)}
+.clip-A .introword{filter:brightness(.42) saturate(1.4)}
+.clip-A .intro p,.clip-A .hint{color:var(--forest)}
+.switch{position:fixed;left:50%;top:52px;transform:translateX(-50%);z-index:30;display:flex;gap:6px;font:500 11px Jost,sans-serif;letter-spacing:.16em}
+.switch a{padding:7px 12px;border:1px solid rgba(176,139,79,.5);background:rgba(14,35,28,.7);color:var(--lime)}
+.switch a.on{background:var(--gold);color:var(--forest-deep)}
+
+.mid{align-items:center;justify-content:flex-end;padding-bottom:9vh;text-align:center}
+.mid p{font-size:clamp(26px,3.6vw,52px);line-height:1.1;font-weight:400;max-width:16ch;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+
+.end{justify-content:center;padding:0 clamp(22px,7vw,110px)}
+.end .mark{width:min(36vw,380px);height:auto;clip-path:inset(100% 0 0 0)}
+.end .word{width:min(40vw,420px);height:auto;margin-top:28px}
+.end h1{font-size:clamp(34px,4.6vw,68px);font-weight:400;line-height:1.02;margin-top:30px;max-width:12ch}
+.end .cta{display:inline-flex;gap:14px;align-items:center;margin-top:30px;padding:15px 26px;border:1px solid var(--gold);color:var(--lime);font-size:12px;letter-spacing:.24em;text-transform:uppercase;width:max-content;transition:background .3s}
+.end .cta:hover{background:var(--gold);color:var(--forest-deep)}
+.hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--lime);opacity:.75}
+
+/* range: four drop windows */
+.range{background:var(--forest-deep);padding:clamp(80px,12vw,160px) clamp(20px,6vw,90px) clamp(70px,9vw,120px)}
+.range header.s{position:static;mix-blend-mode:normal;display:block;padding:0;text-transform:none;letter-spacing:0;font-size:inherit;color:inherit;max-width:640px;margin:0 auto 70px;text-align:center}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-soft)}
+.range h2{font-size:clamp(38px,5vw,72px);font-weight:400;line-height:1.02;margin-top:16px}
+.range .lede{margin-top:18px;font-size:16px;line-height:1.7;color:rgba(243,235,221,.72)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.6vw,40px);max-width:1260px;margin:0 auto}
+.card{display:flex;flex-direction:column;align-items:center;text-align:center}
+.drop{width:100%;aspect-ratio:3/4;clip-path:url(#dropclip);background:#0a1a15;position:relative;overflow:hidden}
+.drop img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .drop img{transform:scale(1.1)}
+.card h3{font-size:34px;font-weight:500;margin-top:22px}
+.card p{font-size:14px;line-height:1.6;color:rgba(243,235,221,.7);margin-top:6px;max-width:24ch}
+.card .go{margin-top:14px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-soft)}
+.card .soon{color:rgba(243,235,221,.45)}
+.note{margin:56px auto 0;text-align:center;font-size:11px;letter-spacing:.14em;color:rgba(243,235,221,.35)}
+
+footer{border-top:1px solid rgba(176,139,79,.25);padding:34px clamp(20px,6vw,90px);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:12px;color:rgba(243,235,221,.55);letter-spacing:.06em}
+footer nav{display:flex;flex-wrap:wrap;gap:10px 22px}
+
+@media (max-width:760px){
+  .intro{padding-top:16vh}
+  .intro img{width:78vw}
+  .end{justify-content:flex-start;padding-top:15vh;align-items:center;text-align:center}
+  .end .mark{width:30vw}
+  .end .word{width:56vw;margin-top:12px}
+  .end h1{font-size:30px;margin-top:12px;max-width:none}
+  .end .cta{position:absolute;bottom:7vh;left:50%;transform:translateX(-50%);background:rgba(14,35,28,.55);backdrop-filter:blur(6px)}
+  .veil{background:linear-gradient(180deg,rgba(14,35,28,.9) 0%,rgba(14,35,28,.35) 34%,rgba(14,35,28,0) 50%,rgba(14,35,28,0) 75%,rgba(14,35,28,.7) 100%)}
+  .cards{grid-template-columns:1fr 1fr;gap:34px 16px}
+  .card h3{font-size:27px}
+  .card p{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){.hero{height:100vh}}
+
+/* scroll cue (after webwerk.lu) */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.cue{position:fixed;right:clamp(18px,4vw,48px);bottom:clamp(18px,4vw,40px);z-index:30;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;cursor:pointer;
+  border:1.5px solid var(--gold);color:var(--gold-soft);background:rgba(14,35,28,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  transition:opacity .4s,visibility .4s,background .3s,color .3s}
+.cue svg{animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+.cue:hover,.cue:focus-visible{background:var(--gold);color:var(--forest-deep);outline:none}
+.cue.off{opacity:0;visibility:hidden}
+@media (min-width:900px){.cue{width:56px;height:56px}}
+@media (prefers-reduced-motion:reduce){.cue svg{animation:none}}
+
+/* specimen E: calm film; type on the cloud sea */
+.veil{display:none}
+.hint{color:var(--forest);opacity:.8}
+.intro{padding-top:13vh}
+.intro img{width:min(40vw,420px)}
+.intro p{margin-top:14px}
+.end{justify-content:flex-end;align-items:center;text-align:center;padding:0 24px 8vh;color:var(--forest)}
+.end .word{width:min(20vw,240px);margin-top:0}
+.end h1{color:var(--forest);font-size:clamp(28px,3.2vw,46px);margin-top:12px;max-width:none}
+.end .cta{border-color:var(--forest);color:var(--forest);margin-top:20px}
+.end .cta:hover{background:var(--forest);color:var(--lime)}
+@media (max-width:760px){
+  .intro{padding-top:12vh}
+  .intro img{width:70vw}
+  .end{justify-content:flex-end;padding:0 20px 7vh}
+  .end .word{width:44vw;margin-top:0}
+  .end h1{font-size:28px;margin-top:10px}
+  .end .cta{position:static;transform:none;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;margin-top:18px}
+}
+
+/* specimen H: white ground; everything in forest */
+.hint{color:var(--forest)}
+.intro{color:var(--forest)}
+.intro p{color:var(--forest)}
+.end{justify-content:flex-start;padding:8vh 24px 0;color:var(--forest)}
+.end h1{color:var(--forest)}
+.end .cta{position:static;transform:none;margin-top:22px;border-color:var(--forest);color:var(--forest)}
+.end .cta:hover{background:var(--forest);color:var(--lime)}
+@media (max-width:760px){.end{padding-top:12vh}.end .cta{position:static;transform:none;margin-top:18px}}
+
+/* specimen I: the home below the hero. Warm white ground continues from the film's last frame. */
+:root{--paper:#eee8e0;--ink:#18382E;--muted:rgba(24,56,46,.62);--rule:rgba(24,56,46,.16)}
+html,body{background:var(--paper)}
+body{color:var(--ink)}
+.eyebrow{color:var(--gold)}
+.ph{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px dashed var(--gold);padding:3px 7px;vertical-align:middle}
+.line{display:inline-block;margin-top:34px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:6px}
+
+header .hl{display:flex;gap:clamp(14px,2.4vw,32px)}
+header .brand{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);line-height:0}
+header .brand img{width:clamp(120px,11vw,150px);height:auto}
+@media (max-width:760px){header{flex-wrap:wrap;row-gap:12px}header .brand{position:static;transform:none;order:-1;flex:0 0 100%;text-align:center}header .brand img{width:104px}}   /* phones: no room beside the links, so the logo gets its own row */
+.end .cta{margin-top:30px}
+.shop{padding:clamp(40px,5vw,72px) clamp(20px,6vw,90px) clamp(70px,8vw,120px)}
+.shop{background:linear-gradient(#f3eee7,var(--paper) 40vh)}  /* continues the film's last colour */
+.shop-head{text-align:center;margin-bottom:clamp(48px,6vw,80px)}
+.shop-head h2{font-size:clamp(38px,5vw,72px);font-weight:400;line-height:1.02;margin-top:14px}
+.product{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,80px);align-items:center;max-width:1240px;margin:0 auto}
+.media{position:relative;aspect-ratio:3/2;overflow:hidden;background:#e7dfd4}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.ph-img{position:absolute;left:12px;bottom:12px;background:rgba(240,235,228,.85)}
+
+.info h3{font-size:clamp(34px,3.4vw,50px);font-weight:500;line-height:1}
+.price{margin-top:14px;font-size:20px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.price .size{font-size:14px;letter-spacing:.12em;color:var(--muted);border-left:1px solid var(--rule);padding-left:12px}
+.desc{margin-top:22px;font-size:16px;line-height:1.75;color:var(--muted);max-width:40ch}
+.buy{display:flex;gap:12px;margin-top:30px}
+.qty{display:flex;align-items:center;border:1px solid var(--rule)}
+.qty button{all:unset;cursor:pointer;width:42px;text-align:center;font-size:18px;line-height:50px}
+.qty output{min-width:22px;text-align:center;font-size:15px}
+.add{all:unset;box-sizing:border-box;cursor:pointer;flex:1;text-align:center;background:var(--ink);color:var(--lime);font-size:12px;letter-spacing:.24em;text-transform:uppercase;line-height:52px;padding:0 26px;transition:background .3s}
+.add:hover{background:var(--forest-deep)}
+.facts{list-style:none;margin-top:28px;border-top:1px solid var(--rule)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--rule);font-size:13px}
+.facts li span:last-child{color:var(--muted)}
+.farm{background:var(--forest);color:var(--lime);padding:clamp(90px,11vw,160px) clamp(20px,6vw,90px)}
+.farm-in{max-width:1240px;margin:0 auto}
+.farm .eyebrow{color:var(--gold-soft)}
+.farm-lead{font-size:clamp(36px,4.6vw,68px);font-weight:400;line-height:1.08;max-width:18em;margin-top:18px}
+.farm-sub{max-width:52ch;margin-top:26px;font-size:17px;line-height:1.75;color:rgba(243,235,221,.78)}
+.farm .line{color:var(--lime)}
+.stages-head{margin-top:clamp(70px,9vw,120px);font-size:clamp(30px,3.2vw,46px);font-weight:400;line-height:1.1;color:var(--lime);margin-bottom:8px}   /* Can 2026-11-10: big enough to read as the line's title */
+.stages{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:30px;border-top:1px solid rgba(176,139,79,.5)}
+.stages li{position:relative;padding:26px clamp(14px,2vw,28px) 0 0}
+.stages li::before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--gold-soft)}
+.stages .when{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:14px}
+.stages .what{display:block;font-size:clamp(26px,2.7vw,40px);line-height:1.2}
+.lab-note{margin-top:16px;font-size:14px;line-height:1.7;color:rgba(243,235,221,.72)}
+.cal{list-style:none;margin-top:22px;border-top:1px solid rgba(176,139,79,.35)}
+.cal li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:18px;align-items:baseline;padding:15px 0;border-bottom:1px solid rgba(176,139,79,.35);font-size:14px;line-height:1.55}
+.cal li span:first-child{color:var(--lime)}
+.cal li span:last-child{color:rgba(243,235,221,.82);text-align:right}
+.info h3 a,.media a{color:inherit;text-decoration:none}
+.media a{display:block;height:100%}
+.table{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);max-width:1240px;margin:clamp(70px,9vw,130px) auto 0;border-top:1px solid var(--rule)}
+.table li{padding:30px clamp(14px,2vw,30px) 0;border-left:1px solid var(--rule)}
+.table li:first-child{border-left:0;padding-left:0}
+.table .n{font-size:15px;color:var(--gold)}
+.table h4{font-size:30px;font-weight:400;margin-top:10px}
+.table p{margin-top:8px;font-size:15px;line-height:1.6;color:var(--muted)}
+
+.mountain{background:var(--forest);color:var(--lime);text-align:center;padding:clamp(90px,11vw,160px) clamp(20px,6vw,90px)}
+.mountain .emblem{width:min(46vw,460px);height:auto;margin-bottom:46px}
+.mountain .eyebrow{color:var(--gold-soft)}
+.mountain h2{font-size:clamp(38px,5vw,72px);font-weight:400;line-height:1.04;margin-top:14px}
+.mountain .lede{max-width:56ch;margin:22px auto 0;font-size:17px;line-height:1.75;color:rgba(243,235,221,.78)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,60px);max-width:1040px;margin:64px auto 0;text-align:left;border-top:1px solid rgba(176,139,79,.35);padding-top:30px}
+.three h4{font-size:28px;font-weight:400;color:var(--gold-soft)}
+.three p{margin-top:8px;font-size:15px;line-height:1.65;color:rgba(243,235,221,.72)}
+.mountain .line{color:var(--lime)}
+
+.gift{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center;max-width:1240px;margin:0 auto;padding:clamp(90px,11vw,160px) clamp(20px,6vw,90px)}
+.gift h2{font-size:clamp(36px,4.4vw,64px);font-weight:400;line-height:1.04;margin-top:14px}
+.gift .lede{margin-top:20px;font-size:16px;line-height:1.75;color:var(--muted);max-width:42ch}
+.notecard{background:#fbf8f3;aspect-ratio:7/5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:8%;
+  box-shadow:0 30px 60px -30px rgba(24,56,46,.35),0 2px 6px rgba(24,56,46,.06);transform:rotate(-2deg);border:1px solid rgba(176,139,79,.35)}
+.notecard img{width:34%;height:auto}
+.ruled{width:62%;display:flex;flex-direction:column;gap:22px}.ruled i{display:block;height:1px;background:rgba(176,139,79,.45)}
+.notecard figcaption{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+
+.foot{display:block;border:0;background:var(--forest-deep);color:rgba(243,235,221,.7);padding:clamp(60px,7vw,100px) clamp(20px,6vw,90px) 34px;letter-spacing:0;font-size:14px}
+.foot .fw{width:min(40vw,300px);height:auto}
+.foot .cols{display:grid;grid-template-columns:repeat(3,minmax(0,220px));gap:30px;margin-top:46px}
+.foot nav{display:flex;flex-direction:column;gap:10px}
+.foot h5{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-soft);font-weight:400;margin-bottom:6px}
+.foot a:hover{color:var(--lime)}
+.foot .legal{margin-top:56px;padding-top:22px;border-top:1px solid rgba(176,139,79,.25);font-size:12px}
+
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,92vw);background:var(--paper);z-index:60;transform:translateX(100%);transition:transform .5s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column;padding:26px}
+.drawer.open{transform:none}
+.dw-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--rule);padding-bottom:16px}
+.dw-head h3{font-size:28px;font-weight:500}
+.dw-head button{all:unset;cursor:pointer;font-size:28px;line-height:1}
+.dw-list{flex:1;min-height:0;overflow-y:auto}
+.dw-empty{padding:28px 0;font-size:15px;color:var(--muted)}
+.dw-item{display:flex;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--rule)}
+.dw-item img{width:84px;height:84px;object-fit:cover;flex:none}
+.dw-item .serif{font-size:22px;line-height:1.1}
+.dw-qty{display:flex;align-items:center;gap:12px;margin-top:8px;font-size:14px}
+.dw-qty button{all:unset;cursor:pointer;width:24px;height:24px;line-height:22px;text-align:center;border:1px solid var(--rule)}
+.dw-qty .rm{width:auto;height:auto;border:0;margin-left:6px;font-size:12px;color:var(--muted);text-decoration:underline}
+.muted{color:var(--muted);font-size:13px;margin-top:4px}
+.dw-foot{margin-top:auto}
+.dw-foot p:first-child{display:flex;justify-content:space-between;font-size:16px}
+.dw-foot .add{display:block;margin-top:18px}
+.scrim{position:fixed;inset:0;background:rgba(14,35,28,.35);z-index:55;opacity:0;pointer-events:none;transition:opacity .4s}
+.scrim.on{opacity:1;pointer-events:auto}
+
+@media (max-width:760px){
+  .stages{grid-template-columns:1fr;border-top:0;border-left:1px solid rgba(176,139,79,.5);margin-left:4px}
+  .stages li{padding:0 0 30px 22px}
+  .stages li:last-child{padding-bottom:0}
+  .stages li::before{top:5px;left:-4px}
+  .product{grid-template-columns:1fr}
+  .media{margin:0 -20px}
+  .ph-img{font-size:8px;letter-spacing:.1em;right:12px}
+  .table{grid-template-columns:1fr}
+  .table li{border-left:0;padding:22px 0;border-bottom:1px solid var(--rule)}
+  .three{grid-template-columns:1fr;gap:24px}
+  .mountain .emblem{width:70vw}
+  .gift{grid-template-columns:1fr}
+  .notecard{transform:rotate(-1.5deg)}
+  .foot .cols{grid-template-columns:1fr 1fr}
+  .foot .cols nav:last-child{grid-column:1/-1}
+}
+
+/* r32: the products under the logo */
+.icons{background:#f3eee7;padding:clamp(30px,5vw,70px) clamp(20px,6vw,90px) clamp(40px,6vw,80px);text-align:center}
+.ic-list{list-style:none;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:clamp(8px,1.6vw,26px);max-width:1240px;margin:clamp(30px,4vw,54px) auto 0}
+.ic-list a{display:flex;flex-direction:column;align-items:center;gap:14px;color:var(--ink);text-decoration:none;padding:10px 0}
+.ic-list svg{width:clamp(50px,5.4vw,76px);height:auto;fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s}
+.ic-list svg .f{fill:var(--gold);stroke:none}
+.ic-list svg .g{stroke:#f3eee7}
+.ic-list svg .d,.ic-list svg .b{fill:var(--gold);stroke:none}
+.ic-list svg .s{stroke-width:1.9}
+.ic-list span{font-size:clamp(19px,1.6vw,24px);line-height:1.1}
+.ic-list a:hover svg,.ic-list a:focus-visible svg{transform:translateY(-4px)}
+@media (max-width:900px){.ic-list{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.ic-list svg{width:58px}}
+
+/* go-live: no checkout yet, no draft tags */
+header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img{display:none!important}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <clipPath id="dropclip" clipPathUnits="objectBoundingBox">
+    <path d="M.5 0C.56 .14 .78 .33 .9 .5C.97 .6 1 .68 1 .75C1 .89 .78 1 .5 1C.22 1 0 .89 0 .75C0 .68 .03 .6 .1 .5C.22 .33 .44 .14 .5 0Z"/>
+  </clipPath>
+</svg>
+
+<header>
+  <span class="hl"><a href="magaza.html" data-en="Shop">Mağaza</a><a href="story.html" data-en="Our story">Hikayemiz</a></span>
+  <a class="brand" href="./"><img src="ida-nefes-wordmark-forest.svg" alt="IDA NEFES"></a>
+  <nav>
+    <button id="lang" aria-label="Dil / Language"><b>TR</b> / EN</button>
+    <a href="#" data-en="Bag (0)">Sepet (0)</a>
+  </nav>
+</header>
+
+<button class="cue" id="cue" type="button"><span class="sr" data-en="Play the animation">Animasyonu oynat</span>
+  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<section class="hero" id="hero" aria-label="Ida Nefes">
+  <div class="stage">
+    <canvas id="film" aria-hidden="true"></canvas>
+    <div class="veil" id="veil"></div>
+
+    <img id="lg" src="ida-nefes-logo-label.svg" alt="" hidden>
+    <div class="layer intro" id="L1">
+      <img class="introword" src="ida-nefes-wordmark-forest.svg" alt="IDA NEFES">
+    </div>
+
+    <div class="layer mid" id="L2">
+      
+    </div>
+
+    <div class="layer end" id="L3">
+    </div>
+
+    <div class="hint" id="hint" data-en="Scroll">Kaydırın</div>
+  </div>
+</section>
+
+<section class="icons" id="urunler">
+  <div class="eyebrow" data-en="Our products">Ürünlerimiz</div>
+  <ul class="ic-list">
+    <li><a href="bal.html"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22.5 13.0 L32.0 18.5 L32.0 29.5 L22.5 35.0 L13.0 29.5 L13.0 18.5Z"/><path d="M41.5 13.0 L51.0 18.5 L51.0 29.5 L41.5 35.0 L32.0 29.5 L32.0 18.5Z"/><path class="f" d="M32.0 31.7 L39.6 36.1 L39.6 44.9 L32.0 49.3 L24.4 44.9 L24.4 36.1Z"/><path d="M32.0 29.5 L41.5 35.0 L41.5 46.0 L32.0 51.5 L22.5 46.0 L22.5 35.0Z"/></svg><span class="serif" data-en="Honey">Bal</span></a></li>
+    <li><a href="magaza.html#polen"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="20" r="7"/><circle cx="19" cy="28" r="7"/><circle cx="45" cy="28" r="7"/><circle cx="32" cy="34" r="7"/><circle cx="19" cy="43" r="7"/><circle cx="45" cy="43" r="7"/><circle cx="32" cy="49" r="7"/><circle class="d" cx="32" cy="20" r="1.1"/><circle class="d" cx="19" cy="28" r="1.1"/><circle class="d" cx="45" cy="28" r="1.1"/><circle class="d" cx="32" cy="34" r="1.1"/><circle class="d" cx="19" cy="43" r="1.1"/><circle class="d" cx="45" cy="43" r="1.1"/><circle class="d" cx="32" cy="49" r="1.1"/></svg><span class="serif" data-en="Pollen">Polen</span></a></li>
+    <li><a href="magaza.html#safran"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 60V43"/><path d="M32 43C21 37 21 20 32 11C43 20 43 37 32 43Z"/><path d="M31 43C20 44 9 35 9 20C15 20 20 22 23.500 26"/><path d="M33 43C44 44 55 35 55 20C49 20 44 22 40.500 26"/><path class="s" d="M32 41C31 33 27 26 25 19M32 41C32 32 32 24 32 16M32 41C33 33 37 26 39 19"/></svg><span class="serif" data-en="Saffron">Safran</span></a></li>
+    <li><a href="magaza.html#truf"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M53.8 33.0 L55.2 34.4 L55.7 35.9 L55.1 37.2 L53.6 38.3 L51.8 39.2 L50.3 40.0 L49.5 40.9 L49.4 42.2 L49.6 43.8 L49.5 45.3 L48.7 46.5 L47.2 47.0 L45.3 47.0 L43.5 46.8 L42.1 46.9 L41.2 47.7 L40.7 49.2 L40.1 51.0 L39.2 52.5 L37.9 53.3 L36.3 53.1 L34.8 52.3 L33.3 51.6 L32.0 51.3 L30.7 51.8 L29.2 52.8 L27.5 53.8 L25.9 54.1 L24.5 53.4 L23.5 51.9 L22.8 50.1 L22.3 48.5 L21.5 47.5 L20.2 47.1 L18.5 47.1 L16.8 47.0 L15.5 46.3 L14.9 45.0 L15.0 43.4 L15.4 41.8 L15.4 40.5 L14.7 39.6 L13.2 38.9 L11.3 38.1 L9.6 37.1 L8.9 35.8 L9.1 34.4 L10.2 33.0 L11.3 31.8 L12.1 30.6 L12.0 29.3 L11.3 27.9 L10.6 26.3 L10.5 24.8 L11.3 23.6 L12.9 22.9 L15.0 22.6 L16.9 22.3 L18.1 21.8 L18.7 20.8 L18.9 19.2 L19.1 17.6 L19.8 16.3 L21.1 15.7 L22.8 15.8 L24.4 16.2 L25.9 16.5 L27.1 16.0 L28.1 14.8 L29.2 13.2 L30.5 11.8 L32.0 11.2 L33.5 11.5 L34.9 12.7 L36.1 14.1 L37.2 15.2 L38.4 15.5 L40.0 15.3 L41.7 14.9 L43.3 14.9 L44.6 15.7 L45.2 17.2 L45.3 19.0 L45.3 20.8 L45.6 22.0 L46.7 22.6 L48.3 23.0 L50.2 23.3 L51.8 24.0 L52.5 25.2 L52.4 26.6 L51.8 28.1 L51.3 29.5 L51.4 30.6 L52.4 31.8Z"/><path d="M22 27C26 24 29 29 33 26C37 23 40 27 44 25M20 37C25 34 28 40 33 36C38 33 41 38 45 35"/><circle class="d" cx="27" cy="44" r="1.1"/><circle class="d" cx="37" cy="45" r="1.1"/><circle class="d" cx="31" cy="20" r="1.1"/></svg><span class="serif" data-en="Truffle">Trüf</span></a></li>
+    <li><a href="magaza.html#salep"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 30C31 22 32 14 33 6"/><path d="M32 22C26 20 22 15 21 9C27 10 31 14 32 22Z"/><path d="M33 18C38 16 42 12 43 6C37 7 34 11 33 18Z"/><path d="M31 31C22 29 15 35 16 45C17 53 23 59 28 57C33 55 33 40 31 31Z"/><path d="M33 31C42 29 49 35 48 45C47 53 41 59 36 57C31 55 31 40 33 31Z"/></svg><span class="serif" data-en="Salep">Salep</span></a></li>
+    <li><a href="magaza.html#adacayi"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M15 57C10 37 23 12 51 7C56 33 38 57 15 57Z"/><path d="M9 62L15 57C25 44 36 28 46 14"/><path d="M21 49C19 44 19 39 20 35M21 49C26 49 31 48 35 46M29 38C27 33 27 28 28 24M29 38C34 38 39 36 43 33M37 26C36 23 36 20 37 17M37 26C41 26 45 24 48 22"/></svg><span class="serif" data-en="Sage">Adaçayı</span></a></li>
+    <li><a href="magaza.html#kekik"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32.0 60 L33.2 56 L34.3 52 L35.3 48 L36.1 44 L36.7 40 L37.0 36 L37.0 32 L36.7 28 L36.1 24 L35.3 20 L34.3 16 L33.2 12 L32.0 8"/><ellipse cx="28.7" cy="47.3" rx="6.2" ry="3.2" transform="rotate(52 28.7 47.3)"/><ellipse cx="40.5" cy="47.3" rx="6.2" ry="3.2" transform="rotate(-52 40.5 47.3)"/><ellipse cx="30.6" cy="40.2" rx="5.8" ry="3.0" transform="rotate(52 30.6 40.2)"/><ellipse cx="41.7" cy="40.2" rx="5.8" ry="3.0" transform="rotate(-52 41.7 40.2)"/><ellipse cx="31.8" cy="33.1" rx="5.5" ry="2.8" transform="rotate(52 31.8 33.1)"/><ellipse cx="42.1" cy="33.1" rx="5.5" ry="2.8" transform="rotate(-52 42.1 33.1)"/><ellipse cx="32.0" cy="26.0" rx="5.1" ry="2.6" transform="rotate(52 32.0 26.0)"/><ellipse cx="41.6" cy="26.0" rx="5.1" ry="2.6" transform="rotate(-52 41.6 26.0)"/><ellipse cx="31.3" cy="18.9" rx="4.7" ry="2.4" transform="rotate(52 31.3 18.9)"/><ellipse cx="40.1" cy="18.9" rx="4.7" ry="2.4" transform="rotate(-52 40.1 18.9)"/><ellipse cx="29.8" cy="11.8" rx="4.3" ry="2.2" transform="rotate(52 29.8 11.8)"/><ellipse cx="38.0" cy="11.8" rx="4.3" ry="2.2" transform="rotate(-52 38.0 11.8)"/></svg><span class="serif" data-en="Thyme">Kekik</span></a></li>
+    <li><a href="magaza.html#biberiye"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32.0 60 L31.0 56 L30.1 52 L29.3 48 L28.7 44 L28.3 40 L28.0 36 L28.0 32 L28.3 28 L28.7 24 L29.3 20 L30.1 16 L31.0 12 L32.0 8"/><path d="M30.2 52.2 Q22.1 49.3 15.4 41.6"/><path d="M30.2 52.2 Q38.3 49.3 45.0 41.6"/><path d="M29.3 47.8 Q21.5 45.0 15.2 37.6"/><path d="M29.3 47.8 Q37.1 45.0 43.5 37.6"/><path d="M28.6 43.4 Q21.2 40.7 15.1 33.7"/><path d="M28.6 43.4 Q36.1 40.7 42.2 33.7"/><path d="M28.2 39.0 Q21.1 36.4 15.2 29.7"/><path d="M28.2 39.0 Q35.3 36.4 41.1 29.7"/><path d="M28.0 34.6 Q21.2 32.2 15.6 25.7"/><path d="M28.0 34.6 Q34.8 32.2 40.4 25.7"/><path d="M28.1 30.2 Q21.6 27.9 16.3 21.8"/><path d="M28.1 30.2 Q34.6 27.9 39.9 21.8"/><path d="M28.5 25.8 Q22.3 23.6 17.3 17.8"/><path d="M28.5 25.8 Q34.6 23.6 39.6 17.8"/><path d="M29.1 21.4 Q23.3 19.3 18.5 13.8"/><path d="M29.1 21.4 Q34.9 19.3 39.7 13.8"/><path d="M29.9 17.0 Q24.4 15.0 20.0 9.9"/><path d="M29.9 17.0 Q35.4 15.0 39.9 9.9"/><path d="M30.9 12.6 Q25.7 10.8 21.5 5.9"/><path d="M30.9 12.6 Q36.0 10.8 40.3 5.9"/></svg><span class="serif" data-en="Rosemary">Biberiye</span></a></li>
+    <li><a href="magaza.html#defne"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 60C20 50 26 42 32 34"/><path d="M32 34C22 34 13 27 10 13C24 12 34 21 32 34Z"/><path d="M32 34C37 22 45 13 58 11C60 25 49 37 32 34Z"/><path d="M32 34C26 28 20 22 15 18M32 34C39 28 47 20 53 15"/><path d="M22 46C31 46 38 50 43 58C34 61 25 56 22 46Z"/><circle class="b" cx="14" cy="44" r="3"/></svg><span class="serif" data-en="Bay laurel">Defne</span></a></li>
+  </ul>
+</section>
+
+<section class="shop" id="koleksiyon">
+  <div class="shop-head">
+    <div class="eyebrow" data-en="The collection">Koleksiyon</div>
+  </div>
+  <div class="product">
+    <div class="media" id="media">
+      <a href="bal.html"><img src="img/bal-lg.webp" alt="Ida Nefes bal kavanozu, pirinç rengi kapak" data-en-alt="An Ida Nefes honey jar with a brass-toned lid"></a>
+      
+      
+    </div>
+    <div class="info">
+      <h3 class="serif"><a href="bal.html" data-en="Ida Nefes Honey">Ida Nefes Bal</a></h3>
+      <p class="price"><span>₺890</span><span class="size">400 g</span></p>
+      <p class="desc" data-en="From our own colonies, on our land on Mount Ida.">Kaz Dağları'ndaki arazimizde, kendi kolonilerimizden.</p>
+      <div class="buy">
+        <div class="qty" role="group" aria-label="Adet"><button type="button" id="minus" aria-label="Azalt">−</button><output id="q">1</output><button type="button" id="plus" aria-label="Artır">+</button></div>
+        <button class="add" type="button" id="add" data-en="Add to bag">Sepete ekle</button>
+      </div>
+      <ul class="facts">
+        <li><span data-en="Shipping">Kargo</span><span data-en="Costs shown at checkout">Ücret ödeme adımında</span></li>
+        <li><span data-en="Instalments">Taksit</span><span data-en="Options shown at checkout">Seçenekler ödeme adımında</span></li>
+        <li><span data-en="Gift">Hediye</span><span data-en="Add a handwritten-style note">Hediye notu eklenebilir</span></li>
+      </ul>
+      <a class="line" href="bal.html" data-en="Product details &rarr;">Ürün detayları &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="farm" id="arazi">
+  <div class="farm-in">
+    <div class="eyebrow" data-en="The land">Arazi</div>
+    <h2 class="serif farm-lead" data-en="Truffle-inoculated oaks, saffron, herbs and bees, on one piece of land on Mount Ida.">Trüf aşılı meşeler, safran, aromatik bitkiler ve arılar; Kaz Dağları'nda aynı arazide.</h2>
+    <p class="farm-sub" data-en="On land never farmed before, we are building production that is measured, analysed and traceable. Ida Nefes is 100% women-founded.">Daha önce tarım yapılmamış bir arazide; ölçülen, analiz edilen ve izlenebilir bir üretim kuruyoruz. Ida Nefes %100 kadın girişimci yapısına sahip.</p>
+    <a class="line" href="story.html" data-en="Our story &rarr;">Hikayemiz &rarr;</a>
+    <h3 class="stages-head serif" data-en="Harvest calendar">Hasat takvimi</h3>
+    <ol class="stages">
+      <li><span class="when" data-en="Harvested">Hasat edildi</span><span class="what serif" data-en="Honey">Bal</span><span class="what serif" data-en="Pollen">Polen</span><span class="what serif" data-en="Saffron">Safran</span></li>
+      <li><span class="when" data-en="Growing">Gelişiyor</span><span class="what serif" data-en="Medicinal and Aromatic Herbs">Tıbbi Aromatik Bitkiler</span><span class="what serif" data-en="Salep">Salep</span></li>
+      <li><span class="when" data-en="2028">2028</span><span class="what serif" data-en="Truffle">Trüf</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="gift" id="hediye">
+  <div class="gift-copy">
+    <div class="eyebrow" data-en="Gifting">Hediye</div>
+    <h2 class="serif" data-en="Send it as a gift.">Hediye olarak gönderin.</h2>
+    <p class="lede" data-en="Add a note to your order. We send it on a card with the jar.">Siparişinize bir not ekleyin. Kavanozla birlikte bir kartta gönderelim.</p>
+    <a class="line" href="#koleksiyon" data-en="Send as a gift &rarr;">Hediye olarak gönder &rarr;</a>
+  </div>
+  <figure class="notecard" aria-label="Hediye notu örneği">
+    <img src="ida-nefes-emblem-gold.svg" alt="">
+    <div class="ruled" aria-hidden="true"><i></i><i></i><i></i></div>
+    <figcaption data-en="Your note">Notunuz</figcaption>
+  </figure>
+</section>
+
+<footer class="foot">
+  <img class="fw" src="ida-nefes-wordmark-gold.svg" alt="IDA NEFES">
+  <div class="cols">
+    <nav><h5 data-en="Shop">Mağaza</h5><a href="magaza.html" data-en="All products">Tüm ürünler</a><a href="bal.html" data-en="Honey">Bal</a><a href="#arazi" data-en="The land">Arazi</a><a href="#hediye" data-en="Gifting">Hediye</a></nav>
+    <nav><h5>Ida Nefes</h5><a href="story.html" data-en="Our story">Hikayemiz</a><a href="#" data-en="Contact">İletişim</a></nav>
+    <nav><h5 data-en="Help">Yardım</h5><a href="#" data-en="Shipping">Kargo</a><a href="#" data-en="Returns">İade</a><a href="#" data-en="Distance sales agreement">Mesafeli satış sözleşmesi</a><a href="#" data-en="KVKK privacy notice">KVKK aydınlatma metni</a><a href="#" data-en="Cookie policy">Çerez politikası</a></nav>
+  </div>
+  <p class="legal">© 2026 Ida Nefes · Kazdağı</p>
+</footer>
+
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Sepet">
+  <div class="dw-head"><h3 class="serif" data-en="Your bag">Sepetiniz</h3><button type="button" id="close" aria-label="Kapat">×</button></div>
+  <p class="dw-empty" id="dw-empty" data-en="Your bag is empty.">Sepetiniz boş.</p>
+  <div class="dw-list" id="dw-list"></div>
+  <div class="dw-foot" id="dw-foot" hidden>
+    <p><span data-en="Subtotal">Ara toplam</span><span id="dw-sub">₺890</span></p>
+    <p class="muted" data-en="Shipping is calculated at checkout.">Kargo ödeme adımında hesaplanır.</p>
+    <a class="add" href="#" data-en="Checkout">Ödemeye geç</a>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<script>
+const FMAP = [[0, 0], [0.185, 60], [0.339, 105], [0.431, 135], [0.616, 157], [0.638, 157], [1, 229]];
+const EDGE = [["#f0ebe4", "#e8ded5"], ["#f0ebe4", "#e8ded5"], ["#f0ebe4", "#e8ded5"], ["#f0ebe4", "#e8ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e8ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe4", "#e7ded5"], ["#f0ebe3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e8ded5"], ["#f0eae3", "#e8ded5"], ["#f0eae3", "#e8ded5"], ["#f0eae3", "#e8ded6"], ["#efeae3", "#e8ded5"], ["#f0eae3", "#e8ded5"], ["#efeae3", "#e8ded5"], ["#f0eae3", "#e8ded5"], ["#efeae3", "#e8dfd5"], ["#f0eae3", "#e8dfd5"], ["#f0eae3", "#e8dfd5"], ["#f0eae3", "#e8dfd5"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#efe9e2", "#e8ded5"], ["#f0eae3", "#e8dfd5"], ["#efeae3", "#e8dfd5"], ["#f0eae3", "#e8dfd5"], ["#efeae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd5"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd5"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#efeae3", "#e8dfd5"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0eae4", "#e8dfd6"], ["#f0eae4", "#e8dfd6"], ["#f0eae4", "#e8dfd6"], ["#f0eae3", "#e8dfd6"], ["#f0ebe4", "#e8ded6"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#f0eae3", "#e7ded5"], ["#efeae3", "#e7ded4"], ["#efe9e2", "#e7ded4"], ["#efe9e2", "#e7ded4"], ["#efe9e2", "#e6ddd4"], ["#efe9e2", "#e6ddd4"], ["#efe9e3", "#e6ddd4"], ["#efe9e2", "#e6ddd4"], ["#efe9e2", "#e6ddd4"], ["#efe9e2", "#e6ddd4"], ["#f1ebe4", "#e6ddd3"], ["#f1ebe4", "#e6ddd3"], ["#f1ebe4", "#e5ddd3"], ["#f1ebe4", "#e5ddd3"], ["#f0ebe4", "#e5dcd3"], ["#f0eae4", "#e5dcd3"], ["#f0eae4", "#e5dcd3"], ["#f0eae4", "#e6ddd3"], ["#efe9e2", "#e6ddd3"], ["#f0eae3", "#e7ddd3"], ["#efeae3", "#e7ddd3"], ["#f0eae3", "#e6ddd3"], ["#f0eae3", "#e6ddd3"], ["#f0eae3", "#e6ddd2"], ["#f0eae3", "#e6dcd2"], ["#f0eae3", "#e5dcd2"], ["#f0eae3", "#e5dcd2"], ["#f0ebe4", "#e5dcd1"], ["#f0ebe4", "#e4dbd1"], ["#f0ebe4", "#e3dbd1"], ["#f0eae4", "#e2d9cf"], ["#f0ebe4", "#e0d8cd"], ["#f0ebe4", "#ded6cc"], ["#f0ebe4", "#dcd4cb"], ["#f0ebe4", "#dad3ca"], ["#f0eae3", "#d9d2c9"], ["#f0eae3", "#dad3ca"], ["#f0eae3", "#ddd6cc"], ["#f0eae3", "#dfd8cf"], ["#f0eae3", "#e2dcd2"], ["#f0eae3", "#e5ded5"], ["#f0eae3", "#e7e0d7"], ["#f0eae3", "#e9e3da"], ["#efeae3", "#eae4dc"], ["#efe9e2", "#ebe5db"], ["#efe9e2", "#ebe5dc"], ["#efe9e2", "#ebe5dc"], ["#efe9e2", "#ebe5dc"], ["#efe9e2", "#ebe5dc"], ["#efe9e2", "#ebe6dc"], ["#efe9e2", "#ece6dd"], ["#efeae2", "#ece6dd"], ["#efe9e2", "#ece6dd"], ["#f0ebe4", "#ece6de"], ["#f0ebe4", "#ede7de"], ["#f0ebe4", "#ede7df"], ["#f0ebe4", "#ede7df"], ["#f0ebe4", "#ede8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe3", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f0ebe4", "#eee8e0"], ["#f3efe7", "#f1ece3"], ["#f3efe7", "#f1ece3"], ["#f3efe7", "#f1ece3"], ["#f3efe7", "#f1ece3"], ["#f3efe7", "#f1ece4"], ["#f3efe7", "#f1ece4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f3efe7", "#f1ede4"], ["#f2eee6", "#f1ece4"], ["#f3eee7", "#f1ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee6", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3eee7", "#f2ede4"], ["#f3ede7", "#f2ede5"], ["#f3ede7", "#f2ede5"], ["#f3ede7", "#f2ede5"], ["#f3ede7", "#f2ede5"], ["#f3ede7", "#f2ede5"], ["#f3ede7", "#f2ede5"], ["#f3ede7", "#f2ede6"], ["#f3ede7", "#f2ede6"], ["#f3ede7", "#f2ede6"], ["#f3ede7", "#f2ede6"], ["#f3ede7", "#f2ede6"], ["#f3ede7", "#f2ede6"], ["#f3ede7", "#f2ede6"], ["#f3ede7", "#f2ede6"], ["#f3ede7", "#f2ede6"], ["#f3ede7", "#f2ede6"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"], ["#f3eee7", "#f3eee7"]];
+// Hero E (calm-v9 pair 3): the forested peak condenses into one honey drop. Frames scrubbed by scroll.
+const DIR = 'frames-white', N = 230;
+let SKY = '#142e24', CLOUD = '#d1bfa6';            // sampled from the film's top and bottom rows
+const frames = new Array(N), cv = document.getElementById('film'), cx = cv.getContext('2d');
+const hero = document.getElementById('hero');
+const L1 = document.getElementById('L1'), L3 = document.getElementById('L3');
+const hint = document.getElementById('hint');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ss = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
+
+for (let i = 0; i < N; i++) {
+  const im = new Image();
+  im.src = `${DIR}/f${String(i).padStart(3, '0')}.webp`;
+  im.onload = () => { frames[i] = im; if (i === 0 || i === N - 1) draw(); };
+}
+function size() { const d = Math.min(devicePixelRatio || 1, 2); cv.width = cv.clientWidth * d; cv.height = innerHeight * d; draw(); }
+function nearest(i) { for (let k = 0; k < N; k++) { if (frames[i - k]) return frames[i - k]; if (frames[i + k]) return frames[i + k]; } }
+function progress() { if (reduce) return 1; const r = hero.getBoundingClientRect(); return clamp(-r.top / (r.height - innerHeight)); }
+
+function draw() {
+  const p = progress();
+  const pv = clamp(p / 0.93);                          // the film runs over the first 80%, then holds on the drop
+  // optional piecewise timing map [[progress, frame], ...] so a phase can get more scroll than the film gives it
+  const fpos = typeof FMAP === 'undefined' ? pv * (N - 1) : (() => { for (let k = 1; k < FMAP.length; k++) { const [a, fa] = FMAP[k - 1], [b, fb] = FMAP[k]; if (pv <= b) return fa + (fb - fa) * clamp((pv - a) / (b - a)); } return N - 1; })();
+  const lg = document.getElementById('lg'), lgReady = lg && lg.complete && lg.naturalWidth > 0;
+  const fi = Math.round(fpos), im = nearest(fi === N - 1 && lg && !lgReady ? N - 2 : fi);   // the last frame is empty paper: without the logo, stay on the one before
+  if (typeof EDGE !== 'undefined') [SKY, CLOUD] = EDGE[fi];   // per-frame edge colours, so the phone band has no seam
+  if (im) {
+    const W = cv.width, H = cv.height, portrait = W / H < 1.2;
+    // landscape: cover. portrait: a wide band through the middle, sky above and cloud below filled in
+    const TRIM = 18, iw = im.width - 2 * TRIM;        // every 1920 px frame carries black strips on its left (14 px) and right (16 px) edges
+    const zoom = N > 158 ? 2.4 - 0.7 * clamp((fi - 158) / ((N - 158) * 0.45)) : 2.4;  // phones: the whole logo has to fit the width
+    const floor = N > 158 ? 0.5 - 0.2 * clamp((fi - 158) / ((N - 158) * 0.45)) : 0.5;   // on tall phones this height rule, not the zoom, set the size and cut off the name
+    const s = portrait ? Math.max((W * zoom) / iw, H * floor / im.height) : Math.max(W / iw, H / im.height);
+    const dw = iw * s, dh = im.height * s;
+    const x = (W - dw) / 2, y = portrait ? H * 0.42 - dh / 2 : (H - dh) * (0.5 + 0.42 * ss(100, 150, fi));   // wide screens crop the frame: during the clouds the crop moves up, so the logo's name is not cut off at the bottom
+    const g = cx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, SKY); g.addColorStop(clamp((y + dh * 0.5) / H), SKY); g.addColorStop(clamp((y + dh * 0.75) / H), CLOUD); g.addColorStop(1, CLOUD);
+    cx.fillStyle = g; cx.fillRect(0, 0, W, H);
+    cx.drawImage(im, TRIM, 0, iw, im.height, x, y, dw, dh);
+    if (portrait) {                                   // feather the band's top and bottom edges into the fills
+      const f = dh * (fi < N - 22 ? 0.12 : 0.03);     // the logo's name reaches the band's lower edge, so the feather gets out of its way
+      const edge = (y0, y1, col) => { const e = cx.createLinearGradient(0, y0, 0, y1); e.addColorStop(0, col); e.addColorStop(1, col + '00'); cx.fillStyle = e; cx.fillRect(0, Math.min(y0, y1), W, Math.abs(y1 - y0)); };
+      edge(y, y + f, SKY); edge(y + dh, y + dh - f, CLOUD);
+    }
+    // Can 2026-11-09: the logo jumped "a tad bit to the right": it was a separate element placed from the window width, which includes the scrollbar. Drawn on the canvas it shares the film's coordinates.
+    if (lgReady && im === frames[N - 1]) cx.drawImage(lg, x + (520 - TRIM) * s, y + 553 * s, 880 * s, 880 * s * lg.naturalHeight / lg.naturalWidth);
+  }
+  const o1 = 1 - ss(0.021, 0.1, p), o3 = ss(0.82, 0.93, p);
+  L1.style.opacity = o1; L1.style.transform = `translateY(${-p * 120}px)`;
+  L3.style.opacity = o3; L3.style.transform = `translateY(${(1 - o3) * 18}px)`; L3.classList.toggle('on', o3 > 0.5);
+  hint.style.opacity = 1 - ss(0.0074, 0.043, p);
+}
+let raf = 0;
+addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; draw(); }); }, { passive: true });
+addEventListener('resize', size);
+const lgEl = document.getElementById('lg'); if (lgEl) lgEl.addEventListener('load', draw);
+size();
+
+// scroll cue: glides to the next stop. The hero leg is slow so the whole implosion plays out.
+(() => {
+  const cue = document.getElementById('cue');
+  const stops = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const heroEnd = hero.offsetTop + hero.offsetHeight - innerHeight;
+    const shop = document.getElementById('koleksiyon').offsetTop;
+    return [heroEnd, shop].map(y => Math.min(max, Math.max(0, Math.round(y))));
+  };
+  const next = () => stops().find(y => y > scrollY + 8);
+  let glide = 0;
+  function glideTo(y) {
+    if (reduce) { scrollTo(0, y); return; }
+    cancelAnimationFrame(glide);
+    const y0 = scrollY, d = y - y0, t0 = performance.now();
+    const inHero = y0 < hero.offsetTop + hero.offsetHeight - innerHeight - 8;
+    const ms = inHero ? 6500 * Math.min(1, Math.abs(d) / (hero.offsetHeight - innerHeight)) + 600 : Math.min(2400, Math.max(900, Math.abs(d) * .9));
+    const ease = u => -(Math.cos(Math.PI * u) - 1) / 2;
+    const step = now => { const u = Math.min(1, (now - t0) / ms); scrollTo(0, y0 + d * ease(u)); if (u < 1) glide = requestAnimationFrame(step); };
+    glide = requestAnimationFrame(step);
+  }
+  ['wheel', 'touchstart', 'keydown'].forEach(ev => addEventListener(ev, () => cancelAnimationFrame(glide), { passive: true }));
+  cue.addEventListener('click', () => { const n = next(); if (n !== undefined) glideTo(n); });
+  const update = () => cue.classList.toggle('off', next() === undefined);
+  addEventListener('scroll', update, { passive: true }); addEventListener('resize', update); update();
+})();
+
+let lang = 'tr';
+document.getElementById('lang').addEventListener('click', () => {
+  lang = lang === 'tr' ? 'en' : 'tr';
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-en]').forEach(el => {
+    if (!el.dataset.tr) el.dataset.tr = el.innerHTML;
+    el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.tr;
+  });
+  document.getElementById('lang').innerHTML = lang === 'tr' ? '<b>TR</b> / EN' : 'TR / <b>EN</b>';
+});
+
+
+// bag: shared by home, the honey page and the story page; survives moving between pages in one visit
+(() => {
+  const CATALOG = {"bal": {"tr": "Ida Nefes Bal", "en": "Ida Nefes Honey", "img": "img/bal-lg.webp", "size": "400 g", "price": 890}};
+  const MAX = 12, KEY = 'ida-nefes-bag', $ = id => document.getElementById(id), tl = v => '₺' + v.toLocaleString('tr-TR');
+  const bag = new Map();
+  try { for (const [id, c] of JSON.parse(sessionStorage.getItem(KEY) || '[]')) if (CATALOG[id] && c > 0) bag.set(id, Math.min(MAX, c)); } catch (e) { /* storage blocked: the bag lasts for this page only */ }
+  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify([...bag])); } catch (e) { /* storage blocked */ } };
+  const q = $('q');
+  let n = 1;
+  const set = v => { n = Math.max(1, Math.min(MAX, v)); q.value = q.textContent = n; };
+  if (q) { $('minus').onclick = () => set(n - 1); $('plus').onclick = () => set(n + 1); }
+  const drawer = $('drawer'), scrim = $('scrim'), list = $('dw-list'), empty = $('dw-empty'), foot = $('dw-foot');
+  const link = [...document.querySelectorAll('header a')].find(a => /Sepet|Bag/.test(a.textContent));
+  const open = on => { drawer.classList.toggle('open', on); scrim.classList.toggle('on', on); drawer.setAttribute('aria-hidden', !on); };
+  const paint = () => {
+    const en = document.documentElement.lang === 'en';
+    const total = [...bag.values()].reduce((a, b) => a + b, 0);
+    link.dataset.tr = `Sepet (${total})`; link.dataset.en = `Bag (${total})`;
+    link.textContent = en ? link.dataset.en : link.dataset.tr;
+    empty.hidden = total > 0; foot.hidden = total === 0;
+    $('dw-sub').textContent = tl([...bag].reduce((a, [id, c]) => a + CATALOG[id].price * c, 0));
+    list.innerHTML = [...bag].map(([id, count]) => {
+      const p = CATALOG[id];
+      return `<div class="dw-item"><img src="${p.img}" alt=""><div>
+        <p class="serif" data-tr="${p.tr}" data-en="${p.en}">${en ? p.en : p.tr}</p>
+        <p class="muted">${p.size ? p.size + ' · ' : ''}${count} × ${tl(p.price)}</p>
+        <div class="dw-qty"><button type="button" data-act="dec" data-id="${id}" aria-label="Azalt">−</button><span>${count}</span><button type="button" data-act="inc" data-id="${id}" aria-label="Artır">+</button>
+        <button type="button" class="rm" data-act="rm" data-id="${id}" data-tr="Kaldır" data-en="Remove">${en ? 'Remove' : 'Kaldır'}</button></div>
+      </div></div>`;
+    }).join('');
+  };
+  const put = (id, count) => { if (count > 0) bag.set(id, Math.min(MAX, count)); else bag.delete(id); save(); paint(); };
+  list.addEventListener('click', ev => {
+    const b = ev.target.closest('[data-act]');
+    if (!b) return;
+    const c = bag.get(b.dataset.id) || 0;
+    put(b.dataset.id, b.dataset.act === 'inc' ? c + 1 : b.dataset.act === 'dec' ? c - 1 : 0);
+  });
+  if ($('add')) $('add').onclick = () => { put('bal', (bag.get('bal') || 0) + n); set(1); open(true); };
+  link.addEventListener('click', ev => { ev.preventDefault(); open(true); });
+  paint();
+  $('close').onclick = () => open(false); scrim.onclick = () => open(false);
+  addEventListener('keydown', ev => { if (ev.key === 'Escape') open(false); });
+})();
+</script>
+</body>
+</html>
