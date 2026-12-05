@@ -178,6 +178,7 @@ header .brand img{width:clamp(120px,11vw,150px);height:auto}
 .info h3{font-size:clamp(34px,3.4vw,50px);font-weight:500;line-height:1}
 .price{margin-top:14px;font-size:20px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .price .size{font-size:14px;letter-spacing:.12em;color:var(--muted);border-left:1px solid var(--rule);padding-left:12px}
+.price .size:first-child{border-left:0;padding-left:0}
 .desc{margin-top:22px;font-size:16px;line-height:1.75;color:var(--muted);max-width:40ch}
 .buy{display:flex;gap:12px;margin-top:30px}
 .qty{display:flex;align-items:center;border:1px solid var(--rule)}
@@ -317,7 +318,7 @@ header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img,nav[hidde
 </svg>
 
 <header>
-  <span class="hl"><a href="magaza.html" data-en="Shop">Mağaza</a><a href="story.html" data-en="Our story">Hikayemiz</a></span>
+  <span class="hl"><a href="story.html" data-en="Our story">Hikayemiz</a></span>
   <a class="brand" href="./"><img src="ida-nefes-wordmark-forest.svg" alt="IDA NEFES"></a>
   <nav>
     <button id="lang" aria-label="Dil / Language"><b>TR</b> / EN</button>
