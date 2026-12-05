@@ -293,7 +293,7 @@ header .brand img{width:clamp(120px,11vw,150px);height:auto}
 @media (max-width:900px){.ic-list{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.ic-list svg{width:58px}}
 
 /* go-live: no checkout yet, no draft tags */
-header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img{display:none!important}
+header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img,nav[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -384,7 +384,7 @@ header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img{display:n
   <div class="farm-in">
     <div class="eyebrow" data-en="The land">Arazi</div>
     <h2 class="serif farm-lead" data-en="Truffle-inoculated oaks, saffron, herbs and bees, on one piece of land on Mount Ida.">Trüf aşılı meşeler, safran, aromatik bitkiler ve arılar; Kaz Dağları'nda aynı arazide.</h2>
-    <p class="farm-sub" data-en="On land never farmed before, we are building production that is measured, analysed and traceable. Ida Nefes is 100% women-founded.">Daha önce tarım yapılmamış bir arazide; ölçülen, analiz edilen ve izlenebilir bir üretim kuruyoruz. Ida Nefes %100 kadın girişimci yapısına sahip.</p>
+    <p class="farm-sub" data-en="We are building production that is measured, analysed and traceable. Ida Nefes is 100% women-founded.">Ölçülen, analiz edilen ve izlenebilir bir üretim kuruyoruz. Ida Nefes %100 kadın girişimci yapısına sahip.</p>
     <a class="line" href="story.html" data-en="Our story &rarr;">Hikayemiz &rarr;</a>
     <h3 class="stages-head serif" data-en="Harvest calendar">Hasat takvimi</h3>
     <ol class="stages">
@@ -413,8 +413,8 @@ header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img{display:n
   <img class="fw" src="ida-nefes-wordmark-gold.svg" alt="IDA NEFES">
   <div class="cols">
     <nav><h5 data-en="Shop">Mağaza</h5><a href="magaza.html" data-en="All products">Tüm ürünler</a><a href="bal.html" data-en="Honey">Bal</a><a href="#arazi" data-en="The land">Arazi</a><a href="#hediye" data-en="Gifting">Hediye</a></nav>
-    <nav><h5>Ida Nefes</h5><a href="story.html" data-en="Our story">Hikayemiz</a><a href="#" data-en="Contact">İletişim</a></nav>
-    <nav><h5 data-en="Help">Yardım</h5><a href="#" data-en="Shipping">Kargo</a><a href="#" data-en="Returns">İade</a><a href="#" data-en="Distance sales agreement">Mesafeli satış sözleşmesi</a><a href="#" data-en="KVKK privacy notice">KVKK aydınlatma metni</a><a href="#" data-en="Cookie policy">Çerez politikası</a></nav>
+    <nav><h5>Ida Nefes</h5><a href="story.html" data-en="Our story">Hikayemiz</a></nav>
+    <nav hidden><h5 data-en="Help">Yardım</h5><a href="#" data-en="Shipping">Kargo</a><a href="#" data-en="Returns">İade</a><a href="#" data-en="Distance sales agreement">Mesafeli satış sözleşmesi</a><a href="#" data-en="KVKK privacy notice">KVKK aydınlatma metni</a><a href="#" data-en="Cookie policy">Çerez politikası</a></nav>
   </div>
   <p class="legal">© 2026 Ida Nefes · Kazdağı</p>
 </footer>
