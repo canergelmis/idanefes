@@ -305,8 +305,30 @@ header .brand{display:block}
 .col .body{margin-top:14px;font-size:17px;line-height:1.8;color:var(--muted)}
 .col .line{margin-top:clamp(50px,6vw,80px)}
 
+
+/* order panel: orders go to siparis@ by email until there is a checkout */
+.dw-body{flex:1;min-height:0;overflow-y:auto;padding-top:18px}
+.dw-note{font-size:14px;line-height:1.65;color:var(--muted)}
+.dw-note a,.order-status a,.order-sec a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.order{display:flex;flex-direction:column;gap:14px;margin-top:20px}
+.order label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;flex:1;min-width:0}
+.order .row2{display:flex;gap:12px}
+.order .row2 .sm{flex:0 0 90px}
+.order input,.order select,.order textarea{font:inherit;font-size:15px;letter-spacing:0;text-transform:none;color:var(--ink);background:rgba(255,255,255,.55);border:1px solid var(--rule);border-radius:0;padding:11px 12px;width:100%;box-sizing:border-box}
+.order textarea{resize:vertical}
+.order input:focus,.order select:focus,.order textarea:focus{outline:1px solid var(--gold);border-color:var(--gold)}
+.order .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.order .add{flex:none;margin-top:4px}
+.order .add:disabled{opacity:.6;cursor:progress}
+.order-status{font-size:13px;line-height:1.6;min-height:1em}
+.order-status.err{color:var(--saffron)}
+.order-done{padding:28px 0}
+.order-done h4{font-size:30px;font-weight:400}
+.order-done p{margin-top:10px;font-size:15px;line-height:1.65;color:var(--muted)}
+@media (max-width:420px){.order .row2{flex-direction:column}.order .row2 .sm{flex:none}}
+
 /* go-live: no checkout yet, no draft tags */
-header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img,nav[hidden],#hediye{display:none!important}
+.buy + .facts,.ph-img,nav[hidden],#hediye{display:none!important}
 </style>
 </head>
 <body>
@@ -322,7 +344,7 @@ header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img,nav[hidde
   <a class="brand" href="./"><img src="ida-nefes-wordmark-forest.svg" alt="IDA NEFES"></a>
   <nav>
     <button id="lang" aria-label="Dil / Language"><b>TR</b> / EN</button>
-    <a href="#" data-en="Bag (0)">Sepet (0)</a>
+    <a href="./#siparis" data-order data-en="Order">Sipariş</a>
   </nav>
 </header>
 
@@ -358,19 +380,39 @@ header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img,nav[hidde
   <div class="cols">
     <nav><h5 data-en="Our products">Ürünlerimiz</h5><a href="bal.html" data-en="Honey">Bal</a><a href="./#arazi" data-en="The land">Arazi</a></nav>
     <nav><h5>Ida Nefes</h5><a href="story.html" data-en="Our story">Hikayemiz</a></nav>
+    <nav><h5 data-en="Orders">Sipariş</h5><a href="mailto:siparis@idanefes.com">siparis@idanefes.com</a><a href="mailto:info@idanefes.com">info@idanefes.com</a></nav>
     <nav hidden><h5 data-en="Help">Yardım</h5><a href="#" data-en="Shipping">Kargo</a><a href="#" data-en="Returns">İade</a><a href="#" data-en="Distance sales agreement">Mesafeli satış sözleşmesi</a><a href="#" data-en="KVKK privacy notice">KVKK aydınlatma metni</a><a href="#" data-en="Cookie policy">Çerez politikası</a></nav>
   </div>
   <p class="legal">© 2026 Ida Nefes · Kazdağı · <a href="https://webwerk.lu/?ref=idanefes" target="_blank" rel="noopener" data-en="Site by Webwerk">Web tasarımı: Webwerk</a></p>
 </footer>
 
-<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Sepet">
-  <div class="dw-head"><h3 class="serif" data-en="Your bag">Sepetiniz</h3><button type="button" id="close" aria-label="Kapat">×</button></div>
-  <p class="dw-empty" id="dw-empty" data-en="Your bag is empty.">Sepetiniz boş.</p>
-  <div class="dw-list" id="dw-list"></div>
-  <div class="dw-foot" id="dw-foot" hidden>
-    <p><span data-en="Subtotal">Ara toplam</span><span id="dw-sub">₺890</span></p>
-    <p class="muted" data-en="Shipping is calculated at checkout.">Kargo ödeme adımında hesaplanır.</p>
-    <a class="add" href="#" data-en="Checkout">Ödemeye geç</a>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="dw-title">
+  <div class="dw-head"><h3 class="serif" id="dw-title" data-en="Place an order">Sipariş ver</h3><button type="button" id="close" aria-label="Kapat">×</button></div>
+  <div class="dw-body">
+    <p class="dw-note" data-en="Online checkout isn't open yet. To order, write to <a href=&quot;mailto:siparis@idanefes.com&quot;>siparis@idanefes.com</a> or fill in the form below. We'll reply by email with payment and shipping details.">Online satışımız henüz açılmadı. Siparişleriniz için <a href="mailto:siparis@idanefes.com">siparis@idanefes.com</a> adresine yazabilir ya da aşağıdaki formu doldurabilirsiniz. Ödeme ve kargo bilgisi için size e-postayla dönüş yapacağız.</p>
+    <form class="order" id="order" action="https://formsubmit.co/siparis@idanefes.com" method="POST">
+      <input type="hidden" name="_subject" value="Yeni sipariş (idanefes.com)">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+      <div class="row2">
+        <label><span data-en="Product">Ürün</span><select name="Ürün"><option value="Ida Nefes Bal 400 g" data-en="Ida Nefes Honey · 400 g">Ida Nefes Bal · 400 g</option></select></label>
+        <label class="sm"><span data-en="Quantity">Adet</span><input type="number" name="Adet" id="order-qty" min="1" max="50" value="1" required></label>
+      </div>
+      <label><span data-en="Full name">Ad soyad</span><input type="text" name="Ad soyad" autocomplete="name" required></label>
+      <div class="row2">
+        <label><span data-en="Email">E-posta</span><input type="email" name="email" autocomplete="email" required></label>
+        <label><span data-en="Phone">Telefon</span><input type="tel" name="Telefon" autocomplete="tel" required></label>
+      </div>
+      <label><span data-en="Delivery address">Teslimat adresi</span><textarea name="Teslimat adresi" rows="3" autocomplete="street-address" required></textarea></label>
+      <label><span data-en="Note (optional)">Not (isteğe bağlı)</span><textarea name="Not" rows="2"></textarea></label>
+      <p class="muted" data-en="We use these details only to prepare and deliver your order.">Bilgilerinizi yalnızca siparişinizi hazırlamak ve göndermek için kullanırız.</p>
+      <button class="add" type="submit" data-en="Send order">Siparişi gönder</button>
+      <p class="order-status" id="order-status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="order-done" id="order-done" hidden>
+      <h4 class="serif" data-en="Thank you.">Teşekkürler.</h4>
+      <p data-en="Your order has reached us. We'll be in touch by email shortly.">Siparişiniz bize ulaştı. Kısa süre içinde e-postayla dönüş yapacağız.</p>
+    </div>
   </div>
 </aside>
 <div class="scrim" id="scrim"></div>
@@ -387,50 +429,7 @@ document.getElementById('lang').addEventListener('click', () => {
   document.getElementById('lang').innerHTML = lang === 'tr' ? '<b>TR</b> / EN' : 'TR / <b>EN</b>';
 });
 
-// bag: shared by home, the honey page and the story page; survives moving between pages in one visit
-(() => {
-  const CATALOG = {"bal": {"tr": "Ida Nefes Bal", "en": "Ida Nefes Honey", "img": "img/bal-lg.webp", "size": "400 g", "price": 890}};
-  const MAX = 12, KEY = 'ida-nefes-bag', $ = id => document.getElementById(id), tl = v => '₺' + v.toLocaleString('tr-TR');
-  const bag = new Map();
-  try { for (const [id, c] of JSON.parse(sessionStorage.getItem(KEY) || '[]')) if (CATALOG[id] && c > 0) bag.set(id, Math.min(MAX, c)); } catch (e) { /* storage blocked: the bag lasts for this page only */ }
-  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify([...bag])); } catch (e) { /* storage blocked */ } };
-  const q = $('q');
-  let n = 1;
-  const set = v => { n = Math.max(1, Math.min(MAX, v)); q.value = q.textContent = n; };
-  if (q) { $('minus').onclick = () => set(n - 1); $('plus').onclick = () => set(n + 1); }
-  const drawer = $('drawer'), scrim = $('scrim'), list = $('dw-list'), empty = $('dw-empty'), foot = $('dw-foot');
-  const link = [...document.querySelectorAll('header a')].find(a => /Sepet|Bag/.test(a.textContent));
-  const open = on => { drawer.classList.toggle('open', on); scrim.classList.toggle('on', on); drawer.setAttribute('aria-hidden', !on); };
-  const paint = () => {
-    const en = document.documentElement.lang === 'en';
-    const total = [...bag.values()].reduce((a, b) => a + b, 0);
-    link.dataset.tr = `Sepet (${total})`; link.dataset.en = `Bag (${total})`;
-    link.textContent = en ? link.dataset.en : link.dataset.tr;
-    empty.hidden = total > 0; foot.hidden = total === 0;
-    $('dw-sub').textContent = tl([...bag].reduce((a, [id, c]) => a + CATALOG[id].price * c, 0));
-    list.innerHTML = [...bag].map(([id, count]) => {
-      const p = CATALOG[id];
-      return `<div class="dw-item"><img src="${p.img}" alt=""><div>
-        <p class="serif" data-tr="${p.tr}" data-en="${p.en}">${en ? p.en : p.tr}</p>
-        <p class="muted">${p.size ? p.size + ' · ' : ''}${count} × ${tl(p.price)}</p>
-        <div class="dw-qty"><button type="button" data-act="dec" data-id="${id}" aria-label="Azalt">−</button><span>${count}</span><button type="button" data-act="inc" data-id="${id}" aria-label="Artır">+</button>
-        <button type="button" class="rm" data-act="rm" data-id="${id}" data-tr="Kaldır" data-en="Remove">${en ? 'Remove' : 'Kaldır'}</button></div>
-      </div></div>`;
-    }).join('');
-  };
-  const put = (id, count) => { if (count > 0) bag.set(id, Math.min(MAX, count)); else bag.delete(id); save(); paint(); };
-  list.addEventListener('click', ev => {
-    const b = ev.target.closest('[data-act]');
-    if (!b) return;
-    const c = bag.get(b.dataset.id) || 0;
-    put(b.dataset.id, b.dataset.act === 'inc' ? c + 1 : b.dataset.act === 'dec' ? c - 1 : 0);
-  });
-  if ($('add')) $('add').onclick = () => { put('bal', (bag.get('bal') || 0) + n); set(1); open(true); };
-  link.addEventListener('click', ev => { ev.preventDefault(); open(true); });
-  paint();
-  $('close').onclick = () => open(false); scrim.onclick = () => open(false);
-  addEventListener('keydown', ev => { if (ev.key === 'Escape') open(false); });
-})();
 </script>
+<script src="order.js"></script>
 </body>
 </html>
