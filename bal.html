@@ -310,8 +310,11 @@ header .brand{display:block}
 .lab-in .lab + .lab-note{margin-top:22px;font-size:13px}
 @media (max-width:760px){.pd-info{grid-template-columns:1fr}}
 
-/* go-live: no checkout yet, no draft tags */
-header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img,nav[hidden],#hediye{display:none!important}
+/* orders by email (no checkout): the bag and the checkout facts stay hidden */
+.order-mail{margin-top:16px;font-size:14px;line-height:1.6;color:var(--muted)}
+.order-mail a{color:var(--ink);border-bottom:1px solid currentColor;overflow-wrap:anywhere}
+.add:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header nav a[data-en^="Bag"],.buy ~ .facts,.drawer,.scrim,.ph-img,nav[hidden],#hediye{display:none!important}
 .pcard .pdesc{margin-top:14px;font-size:15px;line-height:1.6;max-width:44ch}
 .pcard .latin{font-style:italic;font-size:14px;opacity:.75;margin-top:4px}
 .honey-kind{font-size:clamp(20px,1.8vw,24px);font-weight:500;margin-top:18px}
@@ -347,8 +350,9 @@ header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img,nav[hidde
         <p class="desc" data-en="Harvested from our own colonies, on our land in the forest ecosystem of Mount Ida, in Yenice, Çanakkale.">Çanakkale'nin Yenice ilçesinde, Kaz Dağları'nın orman ekosistemindeki arazimizde, kendi kolonilerimizden hasat edildi.</p>
         <div class="buy">
           <div class="qty" role="group" aria-label="Adet"><button type="button" id="minus" aria-label="Azalt">−</button><output id="q">1</output><button type="button" id="plus" aria-label="Artır">+</button></div>
-          <button class="add" type="button" id="add" data-en="Add to bag">Sepete ekle</button>
+          <a class="add" id="order" href="mailto:siparis@idanefes.com" data-en="Order">Sipariş ver</a>
         </div>
+        <p class="order-mail"><span data-en="Or write to us:">Ya da bize yazın:</span> <a href="mailto:siparis@idanefes.com">siparis@idanefes.com</a></p>
         <ul class="facts">
           <li><span data-en="Shipping">Kargo</span><span data-en="Costs shown at checkout">Ücret ödeme adımında</span></li>
           <li><span data-en="Instalments">Taksit</span><span data-en="Options shown at checkout">Seçenekler ödeme adımında</span></li>
@@ -401,7 +405,7 @@ header nav a[data-en^="Bag"],.buy,.buy + .facts,.drawer,.scrim,.ph-img,nav[hidde
   <img class="fw" src="ida-nefes-wordmark-gold.svg" alt="IDA NEFES">
   <div class="cols">
     <nav><h5 data-en="Our products">Ürünlerimiz</h5><a href="bal.html" data-en="Honey">Bal</a><a href="./#arazi" data-en="The land">Arazi</a></nav>
-    <nav><h5>Ida Nefes</h5><a href="story.html" data-en="Our story">Hikayemiz</a></nav>
+    <nav><h5>Ida Nefes</h5><a href="story.html" data-en="Our story">Hikayemiz</a><a href="mailto:siparis@idanefes.com">siparis@idanefes.com</a></nav>
     <nav hidden><h5 data-en="Help">Yardım</h5><a href="#" data-en="Shipping">Kargo</a><a href="#" data-en="Returns">İade</a><a href="#" data-en="Distance sales agreement">Mesafeli satış sözleşmesi</a><a href="#" data-en="KVKK privacy notice">KVKK aydınlatma metni</a><a href="#" data-en="Cookie policy">Çerez politikası</a></nav>
   </div>
   <p class="legal">© 2026 Ida Nefes · Kazdağı · <a href="https://webwerk.lu/?ref=idanefes" target="_blank" rel="noopener" data-en="Site by Webwerk">Web tasarımı: Webwerk</a></p>
@@ -474,6 +478,19 @@ document.getElementById('lang').addEventListener('click', () => {
   paint();
   $('close').onclick = () => open(false); scrim.onclick = () => open(false);
   addEventListener('keydown', ev => { if (ev.key === 'Escape') open(false); });
+})();
+
+// orders by email: the button opens a message with the quantity filled in, in the page's language
+(() => {
+  const a = document.getElementById('order'), q = document.getElementById('q');
+  a.addEventListener('click', () => {
+    const en = document.documentElement.lang === 'en', n = q.value;
+    const subject = en ? `Order: Ida Nefes Honey, ${n} × 400 g` : `Sipariş: Ida Nefes Bal, ${n} × 400 g`;
+    const body = (en
+      ? ['Hello,', '', 'I would like to order:', `Ida Nefes Honey, 400 g, quantity: ${n}`, '', 'Full name:', 'Phone:', 'Delivery address:']
+      : ['Merhaba,', '', 'Sipariş vermek istiyorum:', `Ida Nefes Bal, 400 g, adet: ${n}`, '', 'Ad soyad:', 'Telefon:', 'Teslimat adresi:']).join('\r\n');
+    a.href = `mailto:siparis@idanefes.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
 })();
 </script>
 </body>
