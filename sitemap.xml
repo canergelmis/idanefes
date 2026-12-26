@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.idanefes.com/</loc></url>
-  <url><loc>https://www.idanefes.com/bal.html</loc></url>
-  <url><loc>https://www.idanefes.com/story.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.idanefes.com/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.idanefes.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.idanefes.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.idanefes.com/"/>
+  </url>
+  <url>
+    <loc>https://www.idanefes.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.idanefes.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.idanefes.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.idanefes.com/"/>
+  </url>
+  <url>
+    <loc>https://www.idanefes.com/bal.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.idanefes.com/bal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.idanefes.com/en/honey.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.idanefes.com/bal.html"/>
+  </url>
+  <url>
+    <loc>https://www.idanefes.com/en/honey.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.idanefes.com/bal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.idanefes.com/en/honey.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.idanefes.com/bal.html"/>
+  </url>
+  <url>
+    <loc>https://www.idanefes.com/story.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.idanefes.com/story.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.idanefes.com/en/story.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.idanefes.com/story.html"/>
+  </url>
+  <url>
+    <loc>https://www.idanefes.com/en/story.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.idanefes.com/story.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.idanefes.com/en/story.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.idanefes.com/story.html"/>
+  </url>
 </urlset>
