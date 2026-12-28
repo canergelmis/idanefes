@@ -440,7 +440,7 @@ nav[hidden]{display:none!important}
     </div>
     <div class="info">
       <h3 class="serif"><a href="bal.html" data-en="Ida Nefes Honey">Ida Nefes Bal</a></h3>
-      <p class="price"><span class="size">400 g</span></p>
+      <p class="price"><span class="size">330 ml</span></p>
       <p class="desc" data-en="From our own colonies, on our land on Mount Ida.">Kaz Dağları'ndaki arazimizde, kendi kolonilerimizden.</p>
       <div class="buy">
         <div class="qty" role="group" aria-label="Adet"><button type="button" id="minus" aria-label="Azalt">−</button><output id="q">1</output><button type="button" id="plus" aria-label="Artır">+</button></div>
@@ -596,10 +596,10 @@ size();
   const a = document.getElementById('order'), q = document.getElementById('q');
   a.addEventListener('click', () => {
     const en = document.documentElement.lang === 'en', n = q.value;
-    const subject = en ? `Order: Ida Nefes Honey, ${n} × 400 g` : `Sipariş: Ida Nefes Bal, ${n} × 400 g`;
+    const subject = en ? `Order: Ida Nefes Honey, ${n} × 330 ml` : `Sipariş: Ida Nefes Bal, ${n} × 330 ml`;
     const body = (en
-      ? ['Hello,', '', 'I would like to order:', `Ida Nefes Honey, 400 g, quantity: ${n}`, '', 'Full name:', 'Phone:', 'Delivery address:']
-      : ['Merhaba,', '', 'Sipariş vermek istiyorum:', `Ida Nefes Bal, 400 g, adet: ${n}`, '', 'Ad soyad:', 'Telefon:', 'Teslimat adresi:']).join('\r\n');
+      ? ['Hello,', '', 'I would like to order:', `Ida Nefes Honey, 330 ml, quantity: ${n}`, '', 'Full name:', 'Phone:', 'Delivery address:']
+      : ['Merhaba,', '', 'Sipariş vermek istiyorum:', `Ida Nefes Bal, 330 ml, adet: ${n}`, '', 'Ad soyad:', 'Telefon:', 'Teslimat adresi:']).join('\r\n');
     a.href = `mailto:siparis@idanefes.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 })();
