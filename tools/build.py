@@ -26,10 +26,10 @@ PAGES = {
                'Honey from our own colonies, on our land on Mount Ida (Kaz Dağları) in Yenice, Çanakkale. On the same land: truffle-inoculated oaks, saffron, salep and aromatic herbs.'),
     },
     'honey': {
-        'tr': ('bal.html', 'bal.html', 'Kaz Dağları balı, 400 g · Ida Nefes',
-               "Güz balı ve bahar balı. Yenice, Çanakkale'deki arazimizde kendi kolonilerimizden, 400 g cam kavanozda. 2026 ilkbahar hasadının analiz sonuçları bu sayfada."),
-        'en': ('honey.html', 'honey.html', 'Mount Ida honey, 400 g · Ida Nefes',
-               'Autumn honey and spring honey from our own colonies in Yenice, Çanakkale, in a 400 g glass jar. The analysis results of the spring 2026 harvest are on this page.'),
+        'tr': ('bal.html', 'bal.html', 'Kaz Dağları balı, 330 ml · Ida Nefes',
+               "Güz balı ve bahar balı. Yenice, Çanakkale'deki arazimizde kendi kolonilerimizden, 330 ml cam kavanozda. 2026 ilkbahar hasadının analiz sonuçları bu sayfada."),
+        'en': ('honey.html', 'honey.html', 'Mount Ida honey, 330 ml · Ida Nefes',
+               'Autumn honey and spring honey from our own colonies in Yenice, Çanakkale, in a 330 ml glass jar. The analysis results of the spring 2026 harvest are on this page.'),
     },
     'story': {
         'tr': ('story.html', 'story.html', "Hikayemiz: Kaz Dağları'ndaki arazimiz · Ida Nefes",
@@ -79,12 +79,12 @@ def schema(key, lang):
             '@type': 'Product', '@id': SITE + 'bal.html#product', 'name': 'Ida Nefes Bal' if tr else 'Ida Nefes Honey',
             'url': here, 'image': SITE + 'img/bal-lg.webp', 'description': desc, 'category': 'Bal' if tr else 'Honey',
             'brand': {'@type': 'Brand', 'name': 'Ida Nefes'}, 'manufacturer': {'@id': ORG},
-            'weight': {'@type': 'QuantitativeValue', 'value': 400, 'unitCode': 'GRM'},
             'countryOfOrigin': {'@type': 'Country', 'name': 'Türkiye'},
             'additionalProperty': [
                 prop('Üretim yeri', 'Produced in', 'Yenice, Çanakkale · Kaz Dağları', 'Yenice, Çanakkale · Mount Ida'),
                 prop('Hasat', 'Harvest', '2026 ilkbahar', 'Spring 2026'),
                 prop('Ambalaj', 'Packaging', 'Cam kavanoz', 'Glass jar'),
+                prop('Kavanoz hacmi', 'Jar size', '330 ml', '330 ml'),
                 prop('Prolin', 'Proline', '914,76 mg/kg', '914.76 mg/kg'),
             ]})
     return {'@context': 'https://schema.org', '@graph': graph}
