@@ -225,7 +225,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:10px 22px}
 @media (max-width:760px){.end{padding-top:12vh}.end .cta{position:static;transform:none;margin-top:18px}}
 
 /* specimen I: the home below the hero. Warm white ground continues from the film's last frame. */
-:root{--paper:#eee8e0;--ink:#18382E;--muted:rgba(24,56,46,.62);--rule:rgba(24,56,46,.16)}
+:root{--paper:#eee8e0;--ink:#18382E;--muted:rgba(24,56,46,.82);--gold-ink:#7a5c28;--rule:rgba(24,56,46,.16)}
 html,body{background:var(--paper)}
 body{color:var(--ink)}
 .eyebrow{color:var(--gold)}
@@ -371,6 +371,24 @@ header .brand img{width:clamp(120px,11vw,150px);height:auto}
 .intro h1{line-height:0}
 h2.eyebrow{font-weight:inherit}
 nav[hidden]{display:none!important}
+
+/* top bar: solid paper once the page scrolls under it, so it never runs into the text or vanishes on green */
+body>header{transition:background-color .25s}
+body>header.solid{background:var(--paper);color:var(--ink);mix-blend-mode:normal;box-shadow:0 1px 0 var(--rule)}
+/* small gold labels on paper: a darker gold and 12 px, so they can be read */
+.eyebrow{color:var(--gold-ink);font-size:12px}
+.farm .eyebrow{color:var(--gold-soft)}
+/* larger tap areas; the padding is taken back by the margin, so nothing moves */
+header .hl a,header #lang{padding:15px 0;margin:-15px 0}
+.line,.order-mail a,.faq a,.legal a{position:relative}
+.line::after,.order-mail a::after,.faq a::after,.legal a::after{content:"";position:absolute;inset:-12px 0}
+@media (max-width:760px){
+  body>header{row-gap:18px}
+  header .brand{padding:18px 0 10px;margin:-18px 0 -10px}
+  header .hl a,header #lang{padding:9px 0 17px;margin:-9px 0 -17px}
+  .foot nav{gap:0}
+  .foot nav a{padding:12px 0}
+}
 </style>
 </head>
 <body>
@@ -547,7 +565,7 @@ size();
   const stops = () => {
     const max = document.documentElement.scrollHeight - innerHeight;
     const heroEnd = hero.offsetTop + hero.offsetHeight - innerHeight;
-    const shop = document.getElementById('koleksiyon').offsetTop;
+    const shop = document.getElementById('koleksiyon').offsetTop - document.querySelector('body > header').offsetHeight;   // clear of the top bar
     return [heroEnd, shop].map(y => Math.min(max, Math.max(0, Math.round(y))));
   };
   const next = () => stops().find(y => y > scrollY + 8);
@@ -587,6 +605,14 @@ size();
       : ['Merhaba,', '', 'Sipariş vermek istiyorum:', `Ida Nefes Bal, 450 g, adet: ${n}`, '', 'Ad soyad:', 'Telefon:', 'Teslimat adresi:']).join('\r\n');
     a.href = `mailto:siparis@idanefes.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
+})();
+</script>
+<script>
+// top bar: solid after the opening film (home) or as soon as the page moves (other pages)
+(() => {
+  const bar = document.querySelector('body > header'), hero = document.querySelector('.hero');
+  const update = () => bar.classList.toggle('solid', scrollY > (hero ? hero.offsetTop + hero.offsetHeight - bar.offsetHeight : 8));
+  addEventListener('scroll', update, { passive: true }); addEventListener('resize', update); update();
 })();
 </script>
 </body>
